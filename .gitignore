@@ -1,0 +1,29 @@
+# Compiled class files (build output)
+bin/
+*.class
+
+# Build tool output directories
+target/
+out/
+build/
+
+# Serialized application data generated at runtime
+*.dat
+
+# Eclipse workspace metadata
+.metadata/
+.recommenders/
+.apt_generated/
+
+# Package files
+*.jar
+*.war
+*.ear
+*.nar
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
